@@ -1,0 +1,62 @@
+{
+  "benchmark_timestamp": "2026-06-22T07:00:02Z",
+  "methodology": "Unauthenticated GET to each tool endpoint, measuring 402 challenge response. 5 samples per tool, averaged.",
+  "tools": [
+    {
+      "tool": "hsh-company-intelligence",
+      "url": "https://dod.hshintelligence.com/x402/t/hsh-company-intelligence",
+      "avg_response_time_seconds": .0481,
+      "avg_response_size_bytes": 969,
+      "http_status": 402,
+      "samples": 5
+    },
+    {
+      "tool": "hsh-b2b-contact",
+      "url": "https://dod.hshintelligence.com/x402/t/hsh-b2b-contact",
+      "avg_response_time_seconds": .0412,
+      "avg_response_size_bytes": 1005,
+      "http_status": 402,
+      "samples": 5
+    },
+    {
+      "tool": "hsh-b2b-enriched",
+      "url": "https://dod.hshintelligence.com/x402/t/hsh-b2b-enriched",
+      "avg_response_time_seconds": .0415,
+      "avg_response_size_bytes": 966,
+      "http_status": 402,
+      "samples": 5
+    },
+    {
+      "tool": "hsh-b2b-full",
+      "url": "https://dod.hshintelligence.com/x402/t/hsh-b2b-full",
+      "avg_response_time_seconds": .0418,
+      "avg_response_size_bytes": 1002,
+      "http_status": 402,
+      "samples": 5
+    },
+    {
+      "tool": "hsh-web-scrape",
+      "url": "https://dod.hshintelligence.com/x402/t/hsh-web-scrape",
+      "avg_response_time_seconds": .0354,
+      "avg_response_size_bytes": 1023,
+      "http_status": 402,
+      "samples": 5
+    },
+    {
+      "tool": "hsh-monitoring",
+      "url": "https://dod.hshintelligence.com/x402/t/hsh-monitoring",
+      "avg_response_time_seconds": .0320,
+      "avg_response_size_bytes": 957,
+      "http_status": 402,
+      "samples": 5
+    },
+    {
+      "tool": "hsh-custom-dataset",
+      "url": "https://dod.hshintelligence.com/x402/t/hsh-custom-dataset",
+      "avg_response_time_seconds": .0360,
+      "avg_response_size_bytes": 1034,
+      "http_status": 402,
+      "samples": 5
+    }
+  ]
+}
